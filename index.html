@@ -8,6 +8,14 @@
   <meta name="robots" content="index,follow" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Иконки -->
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="icons/favicon-16x16.png" type="image/png" sizes="16x16">
+  <link rel="icon" href="icons/favicon-32x32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="icons/favicon-48x48.png" type="image/png" sizes="48x48">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="icons/site.webmanifest">
+
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     html { scroll-behavior: smooth; }
@@ -57,14 +65,8 @@
           <h1 class="text-3xl md:text-5xl font-bold leading-tight">Безкоштовна консультація<br/>для залежних та їх родичів</h1>
           <p class="mt-5 text-white/90 md:text-lg">Перший крок до змін — найскладніший. Поговоріть із нами анонімно та безкоштовно. Наркоманія, алкоголізм, ігроманія — ми розуміємо ваш біль і готові підтримати.</p>
           <div class="mt-6 flex flex-wrap items-center gap-3">
-            <a href="tel:+380XXXXXXXXX" class="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-5 py-3 font-semibold text-blue-700 shadow-lg shadow-black/5 hover:shadow-md focus:outline-none focus:ring-2 focus:ring-white">
+            <a href="tel:+380997507612" class="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-5 py-3 font-semibold text-blue-700 shadow-lg shadow-black/5 hover:shadow-md focus:outline-none focus:ring-2 focus:ring-white">
               <span>📞 Безкоштовна розмова</span>
-            </a>
-            <a href="https://t.me/psihodoctor" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 rounded-xl border border-white/70 px-5 py-3 font-semibold text-white hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-white">
-              <span>💬 Написати в Telegram</span>
-            </a>
-            <a href="#chat" class="inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-500 px-5 py-3 font-semibold text-white hover:bg-emerald-400 focus:outline-none focus:ring-2 focus:ring-white">
-              <span>📝 Анонімне звернення</span>
             </a>
           </div>
           <p class="mt-4 text-sm text-white/90">💡 Консультація — це розмова. Без зобов'язань, тиску та готових рішень за вас. Просто підтримка.</p>
@@ -105,65 +107,14 @@
     </div>
   </section>
 
-  <!-- Quick contacts -->
-  <section id="contacts" class="bg-white py-14">
-    <div class="container mx-auto px-4">
-      <h2 class="text-2xl font-bold">Зв'язатися безкоштовно</h2>
-      <p class="mt-2 text-slate-600">Оберіть зручний для вас спосіб. Ми поруч.</p>
-      <div class="mt-6 grid md:grid-cols-3 gap-6">
-        <a href="tel:+380XXXXXXXXX" class="rounded-2xl border p-6 hover:shadow-md focus:outline-none focus:ring-2 focus:ring-blue-600" aria-label="Зателефонувати на гарячу лінію">
-          <div class="text-2xl">📞</div>
-          <div class="mt-3 font-semibold">Телефон 24/7</div>
-          <div class="text-slate-600">+380 ХХ ХХХ ХХ ХХ</div>
-        </a>
-        <a href="https://t.me/psihodoctor" target="_blank" rel="noopener" class="rounded-2xl border p-6 hover:shadow-md focus:outline-none focus:ring-2 focus:ring-blue-600" aria-label="Відкрити Telegram-чат">
-          <div class="text-2xl">💬</div>
-          <div class="mt-3 font-semibold">Telegram-чат</div>
-          <div class="text-slate-600">Швидка анонімна переписка</div>
-        </a>
-        <a href="#chat" class="rounded-2xl border p-6 hover:shadow-md focus:outline-none focus:ring-2 focus:ring-blue-600" aria-label="Відкрити форму анонімного звернення">
-          <div class="text-2xl">📝</div>
-          <div class="mt-3 font-semibold">Форма звернення</div>
-          <div class="text-slate-600">Опишіть ситуація у зручний час</div>
-        </a>
-      </div>
-    </div>
-  </section>
-
   <!-- Anonymous chat form -->
   <section id="chat" class="container mx-auto px-4 py-14">
-    <div class="grid lg:grid-cols-2 gap-8">
-      <div class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200">
-        <h2 class="text-xl font-semibold">Отримати консультацію</h2>
-        <p class="mt-2 text-slate-600">Опишіть вашу ситуацію кількома словами: хто потребує допомоги (ви, родич, друг) і з якою проблемою стикаєтесь (наркотики, алкоголь, азартні ігри). Ми зв'яжемося з вами.</p>
-        <form class="mt-6 space-y-4" id="supportForm" novalidate>
-          <label class="block">
-            <span class="text-sm font-medium">Як до вас звертатися?</span>
-            <input name="name" type="text" class="mt-1 w-full rounded-xl border-slate-300 focus:border-blue-600 focus:ring-blue-600" placeholder="Ім'я або нікнейм" maxlength="60" />
-          </label>
-          <label class="block">
-            <span class="text-sm font-medium">Контакт для зв'язку</span>
-            <input name="contact" type="text" class="mt-1 w-full rounded-xl border-slate-300 focus:border-blue-600 focus:ring-blue-600" placeholder="Номер телефону, Telegram або email" />
-          </label>
-          <label class="block">
-            <span class="text-sm font-medium">Коротко про ситуацію</span>
-            <textarea name="message" rows="6" class="mt-1 w-full rounded-xl border-slate-300 focus:border-blue-600 focus:ring-blue-600" placeholder="Наприклад: 'Шукаю допомоги для сина, алкогольна залежність' або 'Хочу проконсультуватися щодо власної ігроманії'" required></textarea>
-          </label>
-          <div class="flex items-start gap-3">
-            <input id="consent" type="checkbox" class="mt-1 h-4 w-4 rounded border-slate-300 text-blue-600 focus:ring-blue-600" required />
-            <label for="consent" class="text-sm text-slate-700">Я погоджуюсь отримати безкоштовну консультацію та обробку моїх даних для цієї мети. <a href="#privacy" class="underline">Детальніше про конфіденційність</a>.</label>
-          </div>
-          <button type="submit" class="w-full rounded-xl bg-blue-600 px-5 py-3 font-semibold text-white hover:bg-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-600">Надіслати запит на консультацію</button>
-          <p id="formStatus" class="sr-only" role="status" aria-live="polite"></p>
-        </form>
-      </div>
       <div class="rounded-2xl bg-gradient-to-br from-slate-900 to-slate-800 p-6 text-slate-100 shadow-sm">
         <h3 class="text-lg font-semibold">Залежність — це про біль, а не про слабкість</h3>
         <p class="mt-3 text-slate-200/90">Часто за нею ховаються психологічні травми, порожнеча, втрата себе чи сенсу. Консультація — це можливість почати розбиратися в цих причинах, а не просто боротися з наслідками.</p>
         <ul class="mt-4 space-y-2 text-slate-200/90">
           <li class="flex gap-2"><span>•</span> <span>Розмова ні до чого не зобов'язує.</span></li>
           <li class="flex gap-2"><span>•</span> <span>Ви можете бути з будь-якого міста.</span></li>
-          <li class="flex gap-2"><span>•</span> <span>Ми не продаємо послуги під час першої розмови.</span></li>
           <li class="flex gap-2"><span>•</span> <span>Наш фокус — ваше розуміння ситуації та ваш вибір.</span></li>
         </ul>
         <div class="mt-6 rounded-xl bg-white/5 p-4">
@@ -232,8 +183,8 @@
           <div class="font-semibold">Зв'язатися</div>
           <p class="mt-3 text-slate-300">Головне — почати. Один дзвінок або повідомлення може змінити все.</p>
           <div class="mt-4 flex gap-3">
-            <a href="https://t.me/psihodoctor" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-xl border border-slate-600 px-3 py-2 text-sm hover:bg-slate-800">Telegram</a>
-            <a href="tel:+380XXXXXXXXX" class="inline-flex items-center justify-center rounded-xl border border-slate-600 px-3 py-2 text-sm hover:bg-slate-800">Подзвонити</a>
+            <a href="https://t.me/Sozalezjnist_bot?start=w41199362" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-xl border border-slate-600 px-3 py-2 text-sm hover:bg-slate-800">Telegram</a>
+            <a href="tel:+380997507612" class="inline-flex items-center justify-center rounded-xl border border-slate-600 px-3 py-2 text-sm hover:bg-slate-800">Подзвонити</a>
           </div>
         </div>
       </div>
@@ -270,5 +221,13 @@
       }
     });
   </script>
+  <!-- Binotel -->
+  <script type="text/javascript">
+  (function(d, w, s) {
+	var widgetHash = 'hmtq6fzxmqu52ybod4yq', gcw = d.createElement(s); gcw.type = 'text/javascript'; gcw.async = true;
+	gcw.src = '//widgets.binotel.com/getcall/widgets/'+ widgetHash +'.js';
+	var sn = d.getElementsByTagName(s)[0]; sn.parentNode.insertBefore(gcw, sn);
+  })(document, window, 'script');
+</script> 
 </body>
 </html>
